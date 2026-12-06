@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IR Laptop Controller
 
 Control your laptop shutdown using an infrared remote control, Arduino Uno, and Python.
@@ -71,3 +72,6 @@ IR-Laptop-Controller/
 
 ## Author
 Dejla
+=======
+# IR-Laptop-Controller
+>>>>>>> 3e4e906c332f851e1fa4a84897bde4420db50d75
