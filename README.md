@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # IR Laptop Controller
 
 Control your laptop shutdown using an infrared remote control, Arduino Uno, and Python.
@@ -41,37 +41,14 @@ Set your Arduino COM port in `laptop_remote.py`:
 PORT = "COM5"
 SHUTDOWN_BUTTON = "45"
 ```
-
 ## Run
 
 ```bash
 py -3.12 laptop_remote.py
 ```
-
-**Note:** The laptop must be turned on and the Python program must be running for the remote shutdown to work.
-
-## Project Structure
-
-```text
-IR-Laptop-Controller/
-│
-├── arduino/
-│   └── ir_receiver.ino
-│
-├── laptop_remote.py
-├── README.md
-└── video/
-    └── demo.mp4
-```
-
+**Note:** The laptop must be turned on and the Python program must be running for the remote shutdown to work
 ## Features
 - Infrared remote control
 - Wireless command transmission
 - Instant laptop shutdown
 - Arduino and Python integration
-
-## Author
-Dejla
-=======
-# IR-Laptop-Controller
->>>>>>> 3e4e906c332f851e1fa4a84897bde4420db50d75
